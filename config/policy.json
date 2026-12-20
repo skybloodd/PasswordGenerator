@@ -1,0 +1,18 @@
+{
+  "min_length": 8,
+  "recommended_length": 14,
+  "max_input_runes": 128,
+  "min_unique_runes": 6,
+  "allowed_groups": {"lower": true, "upper": true, "digits": true, "symbols": true},
+  "level_thresholds": {"weak": 0, "fair": 35, "good": 60, "strong": 80},
+  "critical_level": "weak",
+  "max_evaluation_millis": 50,
+  "patterns": {
+    "dictionary": {"threshold": 4, "mask_runes": 2, "penalty": 30, "normalize_leet": false},
+    "repeat": {"threshold": 3, "mask_runes": 3, "penalty": 35, "normalize_leet": false},
+    "sequence": {"threshold": 3, "mask_runes": 2, "penalty": 20, "normalize_leet": false},
+    "keyboard": {"threshold": 3, "mask_runes": 3, "penalty": 25, "normalize_leet": true},
+    "year_date": {"threshold": 4, "mask_runes": 2, "penalty": 15, "normalize_leet": false},
+    "leet": {"threshold": 4, "mask_runes": 3, "penalty": 20, "normalize_leet": true}
+  }
+}

@@ -1,0 +1,8 @@
+.env
+/data/
+/results/*
+!/results/.gitkeep
+/.tools/
+*.test
+
+/artifacts/

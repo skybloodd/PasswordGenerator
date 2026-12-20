@@ -1,0 +1,12 @@
+title = "Password bot repository scan"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Intentional training password dictionary and local scanner binaries/results, not credentials"
+paths = [
+  '''internal/password/data/pwdb_top1000\.txt''',
+  '''\.tools/.*''',
+  '''results/.*'''
+]
